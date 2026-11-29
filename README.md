@@ -67,3 +67,6 @@ Do not include passwords, access tokens or personal files.
 ## About this repository
 
 This repository distributes AlwyUninstaller releases, screenshots, and documentation. See [releases](https://github.com/hishamalwy/AlwyUninstaller-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
+
+
+Follow [@alwyapps on X](https://x.com/alwyapps) for Windows tips and app updates.
