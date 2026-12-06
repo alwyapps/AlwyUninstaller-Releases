@@ -16,4 +16,4 @@ Deleting these folders removes everything the app has stored.
 
 ## Contact
 
-Report privacy questions in [Issues](https://github.com/hishamalwy/AlwyUninstaller-Releases/issues). Do not include personal information.
+Report privacy questions in [Issues](https://github.com/alwyapps/AlwyUninstaller-Releases/issues). Do not include personal information.
