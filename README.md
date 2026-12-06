@@ -2,7 +2,7 @@
 
 A Windows uninstaller that removes a program together with what it leaves behind, finds leftovers of programs removed earlier, and cleans caches with one button. Every leftover it removes is kept for 14 days so you can put it back. English and Arabic interfaces are available.
 
-**[Download the latest Windows release](https://github.com/hishamalwy/AlwyUninstaller-Releases/releases/latest)** · [Report a problem](https://github.com/hishamalwy/AlwyUninstaller-Releases/issues)
+**[Download the latest Windows release](https://github.com/alwyapps/AlwyUninstaller-Releases/releases/latest)** · [Report a problem](https://github.com/alwyapps/AlwyUninstaller-Releases/issues)
 
 **Requirements:** Windows 10 version 2004 or later, or Windows 11, 64-bit. The app asks for administrator rights when it opens, because uninstallers, Program Files and the system registry need them.
 
@@ -12,8 +12,8 @@ A Windows uninstaller that removes a program together with what it leaves behind
 
 ## Start here
 
-1. Open the [latest release](https://github.com/hishamalwy/AlwyUninstaller-Releases/releases/latest).
-2. Download `AlwyUninstaller-<version>-win-x64.zip` and extract it, or download `AlwyUninstaller-<version>-win-x64.exe` directly. It is portable: nothing is installed.
+1. Open the [latest release](https://github.com/alwyapps/AlwyUninstaller-Releases/releases/latest).
+2. Download `AlwyUninstaller- -win-x64.zip` and extract it, or download `AlwyUninstaller- -win-x64.exe` directly. It is portable: nothing is installed.
 3. Open `AlwyUninstaller.exe` and review any Windows security warning before deciding whether to run it.
 4. Try it first on a small program you don't need.
 
@@ -55,7 +55,7 @@ A Windows uninstaller that removes a program together with what it leaves behind
 
 ## Help test AlwyUninstaller
 
-If you try it, report what worked and what failed in [Issues](https://github.com/hishamalwy/AlwyUninstaller-Releases/issues). Useful details:
+If you try it, report what worked and what failed in [Issues](https://github.com/alwyapps/AlwyUninstaller-Releases/issues). Useful details:
 
 - App version and Windows version.
 - The program you uninstalled, what you expected, and what happened.
@@ -66,7 +66,6 @@ Do not include passwords, access tokens or personal files.
 
 ## About this repository
 
-This repository distributes AlwyUninstaller releases, screenshots, and documentation. See [releases](https://github.com/hishamalwy/AlwyUninstaller-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
-
+This repository distributes AlwyUninstaller releases, screenshots, and documentation. See [releases](https://github.com/alwyapps/AlwyUninstaller-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
 
 Follow [@alwyapps on X](https://x.com/alwyapps) for Windows tips and app updates.
