@@ -66,6 +66,8 @@ Do not include passwords, access tokens or personal files.
 
 ## About this repository
 
+If AlwyUninstaller is useful to you, star this repository and open an issue when something goes wrong. A star helps other people find it, and an issue with the program and your Windows version is the fastest way to get a problem looked at.
+
 This repository distributes AlwyUninstaller releases, screenshots, and documentation. See [releases](https://github.com/alwyapps/AlwyUninstaller-Releases/releases/latest) for the current version and changes, and [PRIVACY.md](PRIVACY.md) for the privacy information.
 
 Follow [@alwyapps on X](https://x.com/alwyapps) for Windows tips and app updates.
